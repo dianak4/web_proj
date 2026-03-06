@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/index.css">
+    <link href='https://fonts.googleapis.com/css?family=Caveat' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Abel' rel='stylesheet'>
+    <title>Resume Builder</title>
+</head>
+
+<body>
+    <div class="pagetop">
+        <a href="index.html">
+            <img src="../public/images/logo.svg" alt="ProCareer">
+        </a>
+
+        <nav class="nav bar">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="resume_writer.html">Resume Builder</a>
+            <a href="blog_main.html">Blog</a>
+            </ul>
+        </nav>
+        <img src="../public/images/burger_menu.png" alt="burger menu" class="burger-menu">
+    </div>
+    
+    <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="resume_writer.html">Resume Builder</a>
+        <a href="blog_main.html">Blog</a>
+    </div>
+
+    <div class="resume-generator-title">
+        <img src="../public/images/resume_generator.png" alt="resume generator">
+        <h1>Create Your Perfect Resume in Minutes</h1>
+    </div>
+
+    <div class="resume generator descr">
+        <p>Welcome to our <span class="resume-generator">Resume Generator</span>, your
+            one-stop solution for crafting a
+            professional and personalized resume with ease. Whether you're entering the job market for the first time,
+            switching careers, or looking to make an impression in your field, our tool will help you create a resume
+            that
+            stands out.</p>
+    </div>
+
+    <div class="resume-generator-main"><span>How It Works:</span>
+        <ul class="resume-generator-bullet">
+            <li class="bullet point">Fill in Your Information</li>
+                <p>Simply enter your details step-by-step, including your contact information, work
+                    experience, education, skills, and more. We’ve made it easy for you to tailor your resume for any
+                    job.
+                </p>
+            
+            <li class="bullet point">Download Your Resume</li>
+                <p>Once you’re happy with your resume, click to generate a polished PDF that’s ready to
+                    download and share with potential employers. It’s fast, simple, and designed to help you make the
+                    best first
+                    impression.
+                </p>
+            
+        </ul>
+    </div>
+
+    <div class="resume-form">
+
+    <div class="form section">
+        <h3>Contact Information</h3>
+        <input type="text" id="fullName" placeholder="Full Name">
+
+        <input type="text" id="phoneNumber" placeholder="Phone Number">
+
+        <input type="url" id="linkedin" placeholder="LinkedIn Profile">
+
+        <input type="text" id="email" placeholder="Email">
+    </div>
+
+    <div class="form section" id="experience-section">
+        <h3>Professional Experience</h3>
+        <div id="experience-container"></div>
+        <button onclick="addExperience()">Add more experience</button>
+    </div>
+
+    <div class="form section">
+        <h3>Education</h3>
+        <input type="text" id="degree name" placeholder="Degree Name (e.g., Bachelor of Science in Computer Science)">
+
+        <input type="text" id="school name" placeholder="School Name">
+
+        <input type="text" id="grad date" placeholder="Graduation Date">
+
+        <h3>Skills</h3>
+        <input type="text" id="skills"
+            placeholder="A brief description (2–4 sentences) summarizing your career goals, strengths, and what you bring to the job. “How would you describe yourself professionally, and what are your career goals?”">
+
+        <h3>Certifications and Courses</h3>
+        <input type="text" id="certificates" placeholder="Certification or Course Name">
+
+        <input type="text" id="issuing institution" placeholder="Issuing Institution">
+
+        <input type="text" id="complete date" placeholder="Date Completed">
+    </div>
+
+    <a href="finished_resume.html" ><button class="resume-button">Continue</button></a>
+</div>
+
+<footer>
+    <div class="footer">
+        <div class="footer element">
+            <img src="../public/images/ic_outline-email.png" alt="email icon">
+
+            <p>abcd@gmail.com</p>
+        </div>
+
+        <div class="footer element">
+            <img src="../public/images/ic_round-phone.png" alt="email icon">
+
+            <p>+380 (00)-123-45-67</p>
+        </div>
+
+        <div class="footer element">
+            <img src="../public/images/bxs_map.png" alt="email icon">
+
+            <p>st. Street 0</p>
+        </div>
+    </div>
+</footer>
+
+<script src="index_resume.js"></script> 
+    <script>
+        let experienceCount = 0;
+        const maxExperiences = 10;
+
+        function addExperience() {
+            if (experienceCount >= maxExperiences)
+                return;
+
+            experienceCount++;
+            const container = document.getElementById('experience-container');
+
+            const experienceDiv = document.createElement('div');
+            experienceDiv.classList.add('form-section');
+            experienceDiv.innerHTML = `
+            <h3>Experience ${experienceCount}</h3>
+            <input type="text" name="jobTitle${experienceCount}" placeholder="Job Title">
+    
+
+            <input type="text" name="companyName${experienceCount}" placeholder="Company Name">
+    
+            <input type="text" name="employmentDates${experienceCount}" placeholder="Employment Dates (start and end)">
+    
+            <input type="text" name="location${experienceCount}" placeholder="Location">
+    
+            <h3>Key Responsibilities or Achievements:</h3>
+            <textarea name="responsibilities${experienceCount}" rows="3" placeholder="List 3–5 bullet points for each job"></textarea>
+          `;
+
+            container.appendChild(experienceDiv);
+        }
+    </script> 
+
+</body>
+
+</html>

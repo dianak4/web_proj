@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/index.css">
+    <link href='https://fonts.googleapis.com/css?family=Caveat' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Abel' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <title>ProCareer</title>
+
+</head>
+
+<body>
+    <div class="pagetop">
+        <a href="index.html">
+            <img src="../public/images/logo.svg" alt="ProCareer">
+        </a>
+    
+        <nav class="nav bar">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="resume_writer.html">Resume Builder</a>
+            <a href="blog_main.html">Blog</a>
+        </nav>
+    
+        <img src="../public/images/burger_menu.png" alt="burger menu" class="burger-menu">
+    </div>
+    
+    <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="resume_writer.html">Resume Builder</a>
+        <a href="blog_main.html">Blog</a>
+    </div>
+    
+    
+
+    <section id="banner box" class="row">
+        <div class="col banner-text">
+            <p class="upper banner text">Your ideal career is just a step away!</p>
+            <p class="bottom banner text">Find your perfect career path with expert guidance</p>
+        </div>
+
+        <div class="col banner-image">
+            <img src="../public/images/banner-image.png" alt="a lady sitting in front of a computer">
+        </div>
+    </section>
+
+    <section id="about">
+        <p class="top about text">
+            We provide personalized career consultations to help you make informed choices and advance in your
+            professional journey.
+        </p>
+        <div class="about">
+            <div class="col about image">
+                <img src="../public/images/about.png" alt="A man flying on a rocket">
+            </div>
+
+            <div class="col about text">
+                <p>
+                    Are you feeling lost in your career journey? Do you need guidance on how to take the next step? At
+                    Pro <span class="career colored">Career</span> we specialize in helping individuals like you
+                    discover fulfilling career opportunities and enhance their professional skills.
+                </p>
+            </div>
+        </div>
+    </section>
+        <button id="fixed-button">Get Started</button>
+
+    <section class="offer">
+        <h2 class="offer text">What we offer:</h2>
+
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="career offer">
+                        <img src="../public/images/career_counseling.png" alt="">
+
+                        <p class="career title">Career Counseling</p>
+                    </div>
+
+                    <p class="career offer description">
+                        Get personalized guidance to help you navigate your career path. Whether you're exploring new
+                        opportunities or seeking a promotion, our experts will help you make informed decisions aligned
+                        with
+                        your goals and strengths.
+                    </p>
+
+                    <a href="services.html">
+                        <button class="career offer button">More</button>
+                    </a>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="career offer">
+                        <img src="../public/images/resume_writing.png" alt="">
+
+                        <p class="career title">Resume Writing</p>
+                    </div>
+
+                    <p class="career offer description">
+                        Stand out in today’s competitive job market with a professionally crafted resume. We’ll work
+                        with you to
+                        highlight your skills, experiences, and achievements to attract potential employers and land
+                        interviews.
+                    </p>
+                    <a href="services.html">
+                        <button class="career offer button">More</button></a>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="career offer">
+                        <img src="../public/images/job_market_analysis.png" alt="">
+
+                        <p class="career title">Job Market Analysis</p>
+                    </div>
+
+                    <p class="career offer description">
+                        Stay ahead of industry trends with our comprehensive job market analysis. Understand the demand
+                        in your
+                        field, salary expectations, and growth opportunities to make strategic career moves.
+                    </p>
+                    <a href="services.html">
+                        <button class="career offer button">More</button></a>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="career offer">
+                        <img src="../public/images/interview_coaching.png" alt="">
+
+                        <p class="career title">Interview Coaching</p>
+                    </div>
+
+                    <p class="career offer description">
+                        Stay ahead of industry trends with our comprehensive job market analysis. Understand the demand
+                        in your
+                        field, salary expectations, and growth opportunities to make strategic career moves.
+                    </p>
+                    <a href="services.html">
+                        <button class="career offer button">More</button></a>
+                </div>
+            </div>
+
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+        </div>
+    </section>
+
+    <section class="job vacancies search">
+        <p class="job vacancies desc">Looking for new job opportunities? Check out our <span
+                class="curr job styled">Current Job
+                Vacancies</span> section
+            below! We bring you the latest job openings from various industries, tailored to help you find your ideal
+            position. Explore exciting opportunities that match your skills and career goals:
+        </p>
+
+        <hr>
+        <hr>
+
+        <div class="search bar big">
+            <div class="search bar">
+                <input type="text" placeholder="Keywords...">
+                <input type="text" placeholder="Location...">
+            </div>
+
+            <button class="blue button">Search</button>
+        </div>
+    </section>
+
+    <section class="job vacancies results">
+        <!-- Порожній контейнер для вакансій, які будуть додаватися через JavaScript -->
+      </section>      
+
+    <h2>Contact us and get closer to achieving your goals!</h2>
+    <hr>
+    <hr>
+
+    <button id="open-popup" class="get-started">Interested?</button>
+
+    <div id="contactPopup" class="contact-popup hidden">
+        <img src="../public/images/cross_mark.png" alt="cross mark" class="closing mark">
+        <h2 class="contact-text">Leave your contacts for us to arrange a consultation</h2>
+        <div class="input-to-contact">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone" required>
+        </div>
+        <button class="contact-button">Arrange a consultation</button>
+    </div>
+    
+    <footer>
+        <div class="footer">
+            <div class="footer element">
+                <img src="../public/images/ic_outline-email.png" alt="email icon">
+
+                <p>abcd@gmail.com</p>
+            </div>
+
+            <div class="footer element">
+                <img src="../public/images/ic_round-phone.png" alt="email icon">
+
+                <p>+380 (00)-123-45-67</p>
+            </div>
+
+            <div class="footer element">
+                <img src="../public/images/bxs_map.png" alt="email icon">
+
+                <p>st. Street 0</p>
+            </div>
+        </div>
+    </footer>
+    <script src="index.js"></script> 
+    <script>
+        const swiper = new Swiper('.swiper', {
+
+            pagination: {
+                el: '.swiper-pagination',
+            },
+
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+</body>
+
+</html>
